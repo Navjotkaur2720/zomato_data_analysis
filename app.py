@@ -12,7 +12,7 @@ st.set_page_config(
 
 @st.cache_data
 def load_data():
-    archive_name = "dataset/zomato_sample(2).7z"
+    archive_name = "zomato_sample(2).7z"
     with py7zr.SevenZipFile(archive_name, mode="r") as archive:
         csv_filename = archive.getnames()[0]
         if not os.path.exists(csv_filename):
